@@ -1,4 +1,4 @@
-# RoutePilot — Food Delivery Route Optimizer
+# Food Delivery Route Optimizer
 
 A Java 11+ desktop application demonstrating Graphs, Dijkstra's shortest-path algorithm,
 a Min-Heap (`PriorityQueue`) and `HashMap` for a food-delivery routing problem.
